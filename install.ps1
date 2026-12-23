@@ -86,5 +86,5 @@ Write-Host "  Start Menu: $StartMenuLnk"
 Write-Host "  Desktop:    $DesktopLnk"
 Write-Host ''
 Write-Host 'Launch it from the Desktop or Start Menu shortcut, or run:'
-Write-Host "  & \"$InstallExe\""
+Write-Host ('  & "' + $InstallExe + '"')
 Write-Host ''
