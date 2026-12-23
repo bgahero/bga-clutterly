@@ -14,9 +14,33 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](LICENSE)
 [![Build & Release](https://img.shields.io/github/actions/workflow/status/bgahero/bga-clutterly/build.yml?style=for-the-badge&label=Windows%20CI)](.github/workflows/build.yml)
 
-[Features](#-features) • [Cleanup Categories](#-cleanup-categories) • [Safety Model](#-safety-model) • [CLI Reference](#-cli-reference) • [Build from Source](#-build-from-source) • [Architecture](#-architecture)
+[1-Click Install](#-1-click-install-windows) • [Features](#-features) • [Cleanup Categories](#-cleanup-categories) • [Safety Model](#-safety-model) • [CLI Reference](#-cli-reference) • [Build from Source](#-build-from-source) • [Architecture](#-architecture)
 
 </div>
+
+---
+
+## ⚡ 1-Click Install (Windows)
+
+No Rust toolchain required—choose whichever option is easiest.
+
+### Option 1 — Direct 1-Click `.exe` Download
+
+[![Download bga-clutterly.exe](https://img.shields.io/badge/Download-bga--clutterly.exe-22C55E?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/bgahero/bga-clutterly/releases/latest/download/bga-clutterly.exe)
+
+Download the portable **[`bga-clutterly.exe`](https://github.com/bgahero/bga-clutterly/releases/latest/download/bga-clutterly.exe)** and double-click it to launch. It is a single portable executable—no installer and no Rust required.
+
+Browse all builds on the [latest release page](https://github.com/bgahero/bga-clutterly/releases/latest).
+
+### Option 2 — 1-Line PowerShell Installer
+
+Open PowerShell and run:
+
+```powershell
+irm https://raw.githubusercontent.com/bgahero/bga-clutterly/main/install.ps1 | iex
+```
+
+This downloads the latest release to `%LOCALAPPDATA%\Programs\bga-clutterly\` and creates **Desktop** and **Start Menu** shortcuts named **BGA-Clutterly**—no administrator rights required. Re-run the same command anytime to update to the newest release.
 
 ---
 
@@ -175,6 +199,7 @@ bga-clutterly/
 │   ├── cli.rs                    # Headless CLI entrypoint
 │   └── ui/                       # Frosted-slate egui dashboard, theme & tray
 ├── tests/                        # Mock-tree integration tests
+├── install.ps1                   # 1-line PowerShell installer (per-user, no admin)
 ├── build.rs                      # Windows resource embedding
 └── Cargo.toml
 ```
